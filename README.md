@@ -16,8 +16,12 @@ Tsui Hajime prompt box
   - [demo](https://x.com/hajimetwi3/status/2081389354778603618)
 
 - [Tree](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/tree.txt)
-  - [demo](https://x.com/hajimetwi3/status/2088115038439846177)  
+  - [demo](https://x.com/hajimetwi3/status/2088115038439846177)
 
+### Demo ( one-shot prompt for Codex)    
+- [AI slop 3D avatar](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar.ver0.10.txt)  
+  - [demo](https://x.com/hajimetwi3/status/2132837487890550820)
+  
 ### Skills?  
 
 ## Disclaimer
