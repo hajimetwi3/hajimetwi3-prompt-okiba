@@ -18,7 +18,7 @@ Tsui Hajime prompt box
 - [Tree](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/tree.txt)
   - [demo](https://x.com/hajimetwi3/status/2088115038439846177)
 
-### Demo ( one-shot prompt for Codex)    
+### Demo ( one-shot prompt for Codex GPT-6.3 Astra : Max)    
 - [AI slop 3D avatar](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar.ver0.10.txt)  
   - [demo](https://x.com/hajimetwi3/status/2132837487890550820)
   
