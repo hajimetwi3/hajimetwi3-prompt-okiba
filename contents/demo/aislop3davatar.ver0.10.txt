@@ -18,7 +18,7 @@ VRM変換、髪の自動物理演算、実際の配信機材でのトラッキ�
 ⑦Codex GPT-6.3 Astra:Max、またはCodex Cloud GPT-6.3 Astra:Maxで使う事を想定したプロンプトです。
 ⑧Maxでダメだった場合、Persistentにすると良いものができる可能性もあります。
 
---- Claude Code Opus5.6で実行したい場合 ---
+--- Claude Code Opus5.6:Maxで実行したい場合 ---
 ①プロンプト冒頭付近に、以下の文を追記してください。
 　「作業中に画像生成が必要な時はcodexのプラグインを使ってください。」
 ②Claude CodeにOpenAI製のcodexプラグインをインストールしてください。
