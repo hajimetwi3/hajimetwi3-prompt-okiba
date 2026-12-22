@@ -21,7 +21,8 @@ Tsui Hajime prompt box
 ### Demo ( one-shot prompt for Codex GPT-6.3 Astra : Max, Claude Code Opus 5.6)    
 - [AI slop 3D avatar](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar.ver0.10.txt)  
   - [demo(Astra6.3](https://x.com/hajimetwi3/status/2132837487890550820)  
-  - [demo(Opus5.6)](https://x.com/hajimetwi3/status/2135342873596027121)  
+  - [demo(Opus5.6)](https://x.com/hajimetwi3/status/2135384584892416125)
+  - 
   
 ### Skills?  
 
