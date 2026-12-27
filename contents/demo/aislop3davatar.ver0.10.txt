@@ -7,6 +7,7 @@
 ・Claude Code Opus5.6 effort:Max が推奨
 　十数時間～数十時間かかりますが、一番原画に一致しやすい印象です。
 　Codex GPT-6.3 Astra:Max でも可能だが、完成度はOpusに負けやすく、仕上げるには追加プロンプトが多めに必要になりやすい。
+　xhighとかでも動くとは聞きますが、クオリティが低下する可能性はあります。
 ・本プロンプト完了後、見た目に問題が無ければ、以下の追加プロンプトの②を実施すると、口を開けた表情が改善されやすいと思います。
 　https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar_sonota/memo.txt
 
@@ -19,7 +20,7 @@
 ③使う前に「※要追記」の3か所だけ変更してください。
 ④長時間自律実行するため、API従量課金や利用上限の消費にご注意ください。
 ⑤本プロンプトは現状有姿で提供され、動作の正確性・可用性等について一切の保証はありません。 ご利用は自己責任にてお願いします。ファイルのバックアップ等を含め、全ては利用者の責任で行ってください。
-⑥Codex Cloud GPT-6.3 Astra:Maxのみでテストしています。
+⑥Codex Cloud GPT-6.3 Astra:Max／Claude Code Opus5.6:Maxでテストしています。
 ⑦Codex GPT-6.3 Astra:Max、またはCodex Cloud GPT-6.3 Astra:Maxで使う事を想定したプロンプトです。
 ⑧Maxでダメだった場合、Persistentにすると良いものができる可能性もあります。
 ⑨ストレージを数十GB以上使用する可能性があります。空き容量に気を付けてください。
