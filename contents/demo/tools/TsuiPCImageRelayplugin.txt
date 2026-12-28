@@ -1,4 +1,5 @@
 Claude DuetでローカルPC経由で画像生成ができるようになるプラグインを生成できるかもしれないプロンプト
+https://x.com/hajimetwi3/status/2137589093425152262
 
 Codex CLI／OpenAI画像生成API／Google Nano Banana 3のどれかを使って画像生成できます。
 ローカルPCはWindows11を想定しています。Claude Cloudからも使えます。
