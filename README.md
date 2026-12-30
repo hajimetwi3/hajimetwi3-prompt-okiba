@@ -27,6 +27,7 @@ Tsui Hajime prompt box
 
 ### Memo  
 - [memo](https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar_sonota/memo.txt)
+  - [X](https://x.com/hajimetwi3/status/2136458244721926377)  
 
 ### Skills?  
 
