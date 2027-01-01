@@ -50,6 +50,8 @@
 　「最高品質のフル3Dアバター」⇒「最高品質のフル実写3Dアバター」
 　「高品質VTuber向け3Dモデル」⇒「高品質リアルVTuber向け3Dモデル」
 ⑭xhighでも意外にイケる説も？
+⑮ストレージ消費量を抑えたい場合
+　https://github.com/hajimetwi3/hajimetwi3-prompt-okiba/blob/main/contents/demo/aislop3davatar/ver0.11.0.note.txt
 
 --- 参考　Claude Code Opus5.6:Maxで実行したい場合 ---
 ①プロンプト冒頭付近に、以下の文を追記してください。
